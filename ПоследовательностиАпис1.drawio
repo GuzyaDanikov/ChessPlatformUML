@@ -235,8 +235,8 @@
         <mxCell id="ZKNAze_ANM7_4WEtnvbb-5" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="90" width="10" x="420" y="480" as="geometry" />
         </mxCell>
-        <mxCell id="ZKNAze_ANM7_4WEtnvbb-7" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;div style=&quot;font-size: 9px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;[GameEnded != false or&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;TimeOut != false]&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="20" width="190" x="95" y="495" as="geometry" />
+        <mxCell id="ZKNAze_ANM7_4WEtnvbb-7" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;div style=&quot;font-size: 9px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;[GameEnded == false and&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;TimeOut == false]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="90" y="495" as="geometry" />
         </mxCell>
         <mxCell id="IaK8eVxUmsBbSrTreGeN-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":GameField" vertex="1">
           <mxGeometry height="690" width="100" x="640" y="40" as="geometry" />
